@@ -15,6 +15,7 @@
     "@sap/cds-dk": "^9",
     "@sap/ux-ui5-tooling": "^1.26.0",
     "@ui5/cli": "^4.0.56",
+    "axios": "^1.18.0",
     "cds-plugin-ui5": "^0.17.0",
     "esli": "^0.0.2"
   },
